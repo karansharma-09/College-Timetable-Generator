@@ -1,0 +1,24 @@
+/* Tailwind CSS v4 entry — utilities are generated from this single import. */
+@import "tailwindcss";
+
+@layer base {
+  html {
+    /* Remove the grey flash when tapping buttons/links on mobile */
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-slate-100 text-slate-900 antialiased;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+  }
+
+  /* Tailwind v4 preflight resets buttons to `cursor: default` — restore pointer. */
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
